@@ -2,6 +2,8 @@
 
 A screen recording and video editing desktop application built with Python and PyQt6. Designed for tutorial creators, trainers, and educators.
 
+![ScreenStudio Editor](assets/screenshot.png)
+
 ## Features
 
 - **Screen Recording** - Full screen or region capture using `mss`
